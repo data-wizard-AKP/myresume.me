@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arun Kumar Patel | Data Analyst Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .project-card {
+            transition: all 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-indigo-600">Arun Patel</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-indigo-600 px-3 py-2 font-medium">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-indigo-600 px-3 py-2 font-medium">About</a>
+                    <a href="#projects" class="text-gray-700 hover:text-indigo-600 px-3 py-2 font-medium">Projects</a>
+                    <a href="#skills" class="text-gray-700 hover:text-indigo-600 px-3 py-2 font-medium">Skills</a>
+                    <a href="#certifications" class="text-gray-700 hover:text-indigo-600 px-3 py-2 font-medium">Certifications</a>
+                    <a href="#contact" class="text-gray-700 hover:text-indigo-600 px-3 py-2 font-medium">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button p-2 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu hidden md:hidden bg-white shadow-lg">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+            <a href="#home" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-indigo-600">Home</a>
+            <a href="#about" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-indigo-600">About</a>
+            <a href="#projects" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-indigo-600">Projects</a>
+            <a href="#skills" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-indigo-600">Skills</a>
+            <a href="#certifications" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-indigo-600">Certifications</a>
+            <a href="#contact" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-indigo-600">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white pt-32 pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">Hi, I'm <span class="text-indigo-200">Arun Kumar Patel</span></h1>
+                    <p class="text-xl mb-8">Data Analyst with 2+ years of experience in SQL, Excel, Python, and Power BI.</p>
+                    <div class="flex space-x-4">
+                        <a href="#contact" class="bg-white text-indigo-600 px-6 py-3 rounded-lg font-medium hover:bg-indigo-50 transition duration-300">Get In Touch</a>
+                        <a href="#projects" class="border-2 border-white text-white px-6 py-3 rounded-lg font-medium hover:bg-white hover:text-indigo-600 transition duration-300">View Projects</a>
+                    </div>
+                    <div class="mt-8 flex space-x-4">
+                        <a href="https://www.linkedin.com/in/arunkrpatel/" class="text-white hover:text-indigo-200">
+                            <i data-feather="linkedin"></i>
+                        </a>
+                        <a href="https://github.com/data-wizard-akp" class="text-white hover:text-indigo-200">
+                            <i data-feather="github"></i>
+                        </a>
+                        <a href="mailto:arun.analytics.math@gmail.com" class="text-white hover:text-indigo-200">
+                            <i data-feather="mail"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="bg-white p-2 rounded-full shadow-xl">
+                        <img src="http://static.photos/people/640x360/1" alt="Arun Kumar Patel" class="w-64 h-64 rounded-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">My Journey in Data</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="http://static.photos/technology/640x360/2" alt="Data Analysis" class="rounded-lg shadow-lg">
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <p class="text-lg mb-6">
+                        I started my career in customer service and operations, where I quickly discovered the impact of data on decision-making. Over the last 2+ years, I've worked as a <span class="font-semibold text-indigo-600">Senior Operations Executive at IndiaLends</span>, creating dashboards, automating reports, and analyzing customer data to improve efficiency by 15%.
+                    </p>
+                    <p class="text-lg mb-6">
+                        Alongside that, I completed a <span class="font-semibold text-indigo-600">Data Analyst internship at Brainlox</span>, where I designed Power BI dashboards, worked with Python (Pandas, NumPy), and contributed to SQL-based reporting pipelines.
+                    </p>
+                    <p class="text-lg">
+                        With a <span class="font-semibold text-indigo-600">B.Sc. in Mathematics (Honours)</span>, I bring strong analytical skills and a solid foundation in logic and problem-solving. My goal is to continue growing as a data analyst, building solutions that make businesses more efficient and customer-focused.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Featured Projects</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-md">
+                    <img src="http://static.photos/office/640x360/3" alt="Loan Performance Dashboard" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Loan Performance Dashboard</h3>
+                        <p class="text-gray-600 mb-4">Built an interactive dashboard to track loan approvals, disbursals, and turnaround times.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-indigo-100 text-indigo-800 text-xs px-3 py-1 rounded-full">Power BI</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-xs px-3 py-1 rounded-full">SQL</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-xs px-3 py-1 rounded-full">Excel</span>
+                        </div>
+                        <a href="#" class="text-indigo-600 font-medium hover:text-indigo-800">View Project →</a>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-md">
+                    <img src="http://static.photos/technology/640x360/4" alt="Automated MIS Reports" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Automated MIS Reports</h3>
+                        <p class="text-gray-600 mb-4">Automated reporting workflows, reducing manual effort by 20+ hours monthly.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-indigo-100 text-indigo-800 text-xs px-3 py-1 rounded-full">VBA</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-xs px-3 py-1 rounded-full">SQL</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-xs px-3 py-1 rounded-full">Excel</span>
+                        </div>
+                        <a href="#" class="text-indigo-600 font-medium hover:text-indigo-800">View Project →</a>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-md">
+                    <img src="http://static.photos/technology/640x360/5" alt="Engagement Analysis" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Engagement & Retention Analysis</h3>
+                        <p class="text-gray-600 mb-4">Analyzed user engagement and retention during internship at Brainlox.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-indigo-100 text-indigo-800 text-xs px-3 py-1 rounded-full">Python</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-xs px-3 py-1 rounded-full">Power BI</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-xs px-3 py-1 rounded-full">Pandas</span>
+                        </div>
+                        <a href="#" class="text-indigo-600 font-medium hover:text-indigo-800">View Project →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">My Skills</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Skill 1 -->
+                <div class="skill-card bg-gray-50 p-6 rounded-lg shadow-sm transition duration-300">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="database" class="text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">SQL</h3>
+                    <p class="text-gray-600">Advanced querying, data modeling, and database management with MySQL and MS SQL Server.</p>
+                </div>
+                
+                <!-- Skill 2 -->
+                <div class="skill-card bg-gray-50 p-6 rounded-lg shadow-sm transition duration-300">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="bar-chart-2" class="text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Power BI</h3>
+                    <p class="text-gray-600">Creating interactive dashboards and visualizations to communicate data insights.</p>
+                </div>
+                
+                <!-- Skill 3 -->
+                <div class="skill-card bg-gray-50 p-6 rounded-lg shadow-sm transition duration-300">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="code" class="text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Python</h3>
+                    <p class="text-gray-600">Data analysis with Pandas, NumPy, and basic machine learning concepts.</p>
+                </div>
+                
+                <!-- Skill 4 -->
+                <div class="skill-card bg-gray-50 p-6 rounded-lg shadow-sm transition duration-300">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="file-text" class="text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Excel</h3>
+                    <p class="text-gray-600">Advanced formulas, pivot tables, Power Query, and VBA automation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Certifications</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Certification 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i data-feather="award" class="text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-2">Power BI Data Analyst</h3>
+                    <p class="text-gray-600 text-center mb-4">Microsoft Certified</p>
+                    <div class="flex justify-center">
+                        <a href="#" class="text-indigo-600 hover:text-indigo-800 text-sm font-medium">View Credential</a>
+                    </div>
+                </div>
+                
+                <!-- Certification 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i data-feather="award" class="text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-2">SQL for Data Science</h3>
+                    <p class="text-gray-600 text-center mb-4">HackerRank</p>
+                    <div class="flex justify-center">
+                        <a href="#" class="text-indigo-600 hover:text-indigo-800 text-sm font-medium">View Credential</a>
+                    </div>
+                </div>
+                
+                <!-- Certification 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i data-feather="award" class="text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-2">Business Analysis</h3>
+                    <p class="text-gray-600 text-center mb-4">edureka</p>
+                    <div class="flex justify-center">
+                        <a href="#" class="text-indigo-600 hover:text-indigo-800 text-sm font-medium">View Credential</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Get In Touch</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h3 class="text-xl font-semibold mb-4">Let's Connect</h3>
+                    <p class="text-gray-600 mb-6">If you'd like to collaborate, discuss opportunities, or just talk data, reach out:</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center mr-4">
+                                <i data-feather="mail" class="text-indigo-600"></i>
+                            </div>
+                            <a href="mailto:arun.analytics.math@gmail.com" class="text-gray-700 hover:text-indigo-600">arun.analytics.math@gmail.com</a>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center mr-4">
+                                <i data-feather="phone" class="text-indigo-600"></i>
+                            </div>
+                            <a href="tel:+919818915952" class="text-gray-700 hover:text-indigo-600">+91 9818915952</a>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center mr-4">
+                                <i data-feather="linkedin" class="text-indigo-600"></i>
+                            </div>
+                            <a href="https://www.linkedin.com/in/arunkrpatel/" class="text-gray-700 hover:text-indigo-600">linkedin.com/in/arunkrpatel</a>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center mr-4">
+                                <i data-feather="github" class="text-indigo-600"></i>
+                            </div>
+                            <a href="https://github.com/data-wizard-akp" class="text-gray-700 hover:text-indigo-600">github.com/data-wizard-akp</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <form class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+                        </div>
+                        <button type="submit" class="bg-indigo-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-indigo-700 transition duration-300">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <span class="text-xl font-bold">Arun Kumar Patel</span>
+                    <p class="text-gray-400 mt-2">Data Analyst | SQL | Power BI | Python</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="https://www.linkedin.com/in/arunkrpatel/" class="text-gray-400 hover:text-white">
+                        <i data-feather="linkedin"></i>
+                    </a>
+                    <a href="https://github.com/data-wizard-akp" class="text-gray-400 hover:text-white">
+                        <i data-feather="github"></i>
+                    </a>
+                    <a href="mailto:arun.analytics.math@gmail.com" class="text-gray-400 hover:text-white">
+                        <i data-feather="mail"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400 text-sm">
+                <p>© 2023 Arun Kumar Patel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-button').addEventListener('click', function() {
+            document.querySelector('.mobile-menu').classList.toggle('hidden');
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.mobile-menu').classList.add('hidden');
+            });
+        });
+        
+        // Smooth scrolling for all links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
